@@ -1,0 +1,8 @@
+cradle:
+  stack:
+    - path: "./Setup.hs"
+      component: "proyecto-test:lib"
+    - path: "./src"
+      component: "proyecto-test:lib"
+    - path: "./test"
+      component: "proyecto-test:test:proyecto-test-test"
